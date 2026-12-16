@@ -2,7 +2,7 @@
 
 An automatically generated list of my public code repositories.
 
-Generated Dec 16, 2026, 4:20 AM UTC from GitHub user [taziksh](https://github.com/taziksh).
+Generated Dec 16, 2026, 7:28 PM UTC from GitHub user [taziksh](https://github.com/taziksh).
 
 Inspired by [tristan-f-r/tristan-f-r.github.io](https://github.com/tristan-f-r/tristan-f-r.github.io).
 
@@ -19,10 +19,10 @@ Inspired by [tristan-f-r/tristan-f-r.github.io](https://github.com/tristan-f-r/t
 - [collusion-environment (1)](https://github.com/taziksh/collusion-environment) - Study of Collusion (ECE 493 - Game Theory) - Python
 - [recette-app (1)](https://github.com/taziksh/recette-app) - Hack the 6ix 2021. Recette takes care of receipts, recipes and the rest. - JavaScript
 - [mgci-announcements (1)](https://github.com/taziksh/mgci-announcements) ([homepage](https://schoolweb.tdsb.on.ca/marcgarneau/School-Life/Announcements)) - 📺 Official announcements system for Marc Garneau C.I. - JavaScript
-- [inspect_choice_probability (0)](https://github.com/taziksh/inspect_choice_probability) - Score multiple choice in Inspect by the probability of the correct answer - Python
 - [open-science-sync (0)](https://github.com/taziksh/open-science-sync) - Scheduled syncs for open science datasets on Hugging Face
-- [bluedot-rapid-grants (0)](https://github.com/taziksh/bluedot-rapid-grants) - BlueDot Rapid Grants, refreshed weekly - Python
 - [auto-repo-list (0)](https://github.com/taziksh/auto-repo-list) - Python
+- [inspect_choice_probability (0)](https://github.com/taziksh/inspect_choice_probability) - Score multiple choice in Inspect by the probability of the correct answer - Python
+- [bluedot-rapid-grants (0)](https://github.com/taziksh/bluedot-rapid-grants) - BlueDot Rapid Grants, refreshed weekly - Python
 - [taziksh.github.io (0)](https://github.com/taziksh/taziksh.github.io) ([homepage](https://tazik.sh)) - HTML
 - [proton-mail-when-ready (0)](https://github.com/taziksh/proton-mail-when-ready) - JavaScript
 - [jax-wasm (0)](https://github.com/taziksh/jax-wasm)
